@@ -8,7 +8,7 @@ This inventory copies only verified public facts. It does not invent missing spe
 
 ## Business facts currently published
 
-| Field                      | Live value                                                                           | Phase 1 treatment                              |
+| Field                      | Live value                                                                           | Treatment                                      |
 | -------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------- |
 | Public brand               | EcoFuture                                                                            | Use on the new site                            |
 | Phone                      | `+38 (068) 974 30 40`                                                                | Publish                                        |
@@ -17,16 +17,22 @@ This inventory copies only verified public facts. It does not invent missing spe
 | Hours                      | Mon–Fri 8:00–18:00, Sat 9:00–12:00                                                   | Publish                                        |
 | Homepage title             | `Виробник паперових стаканів`                                                        | Preserve as the Ukrainian homepage title       |
 | Homepage description       | `Виробництво та продаж паперових стаканів, стаканчиків, тарілок. Набори для пікніку` | Preserve as the Ukrainian homepage description |
-| Legal name on price list   | `ТОВ «УНАВА ФАСТ»`                                                                   | Do not publish until confirmed                 |
-| Second phone on price list | `0681270146`                                                                         | Do not publish until confirmed                 |
+| Legal name on price list   | `ТОВ «УНАВА ФАСТ»`                                                                   | Confirmed for publication                      |
+| Second phone on price list | `0681270146`                                                                         | Confirmed for publication                      |
 
-Homepage manufacturing claims that still need confirmation before reuse as marketing copy:
+Homepage manufacturing claims reconfirmed as current. Reuse only the live wording and assets:
 
 - Single-wall and double-wall cups, 110–500 ml
+- Corrugated cups
 - Board 190–350 g/m²
 - PE coating 15–22
 - No traditional glue
-- Lids mentioned in homepage copy, but there is no lids category
+- Lids and related products
+- Custom logo or artwork
+- Made in Ukraine
+- Delivery in Ukraine
+
+Do not invent missing certificate names, partner names, MOQ numbers, or lid SKUs.
 
 ## Current information architecture
 
@@ -147,23 +153,36 @@ Selected assets:
 
 Phase 1 product shells still load images from the live WordPress host. Local copies, alt text, and a media migration plan belong to a later phase. No AI-generated product images.
 
+## Confirmed Phase 2 content decisions
+
+- Publish `ТОВ «УНАВА ФАСТ»` and `0681270146`
+- Lids, printing, certifications, partner logos, and homepage manufacturing claims are current
+- Use only live-site wording and assets
+- Ignore blank-spec missing versus unpublished for now; leave incomplete labels
+- Price-list format is deferred; do not ship a PDF in Phase 2
+- Contact-form destination inbox is `ecofutureukr@gmail.com`; choose the provider later; do not wire the form in Phase 2
+- `/shop/` is not the long-term catalogue URL; keep it during Phase 2; choose the replacement URL and `/shop/` 301 before catalogue implementation
+
+Partner logo files copied from the live homepage into `public/partners/` for prototype use:
+
+- `аврора_лого.png`
+- `папірус_лого.svg`
+- `Epicentrk.svg`
+- `ЕКО_МАРКЕТ.svg.png`
+
 ## Missing or unconfirmed content
 
 Confirm before later phases:
 
-- Whether lids are still sold
-- Custom printing and MOQ
-- Certifications
-- Partner logos
-- Manufacturing photos and process claims
-- Which blank size fields are missing versus intentionally unpublished
-- Whether environmental claims on the current homepage are still approved
-- Legal entity and second phone
+- Certificate names, if they should be published
+- Printing MOQ numbers, if they should be published
+- Lid SKUs, if a lids catalogue should exist
 - Privacy policy and any other legal pages
 
 ## What Phase 1 stored in the repo
 
-- `src/content/company.ts` — verified public contacts only
+- `src/content/company.ts` — verified public contacts, including legal name and second phone
+- `public/partners/` — live homepage partner logos copied for prototypes
 - `src/content/categories.ts` — preserved category paths
 - `src/content/products.ts` — 23 products with stable IDs, decoded slugs, localized names/summaries, source categories, and image URLs
 - `public/brand/logo.webp` — current logo file

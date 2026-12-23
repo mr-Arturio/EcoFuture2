@@ -2,8 +2,11 @@ import type { LocalizedString } from "@/types/catalogue";
 
 export const company = {
   brand: "EcoFuture",
+  legalName: "ТОВ «УНАВА ФАСТ»",
   phoneDisplay: "+38 (068) 974 30 40",
   phoneHref: "tel:+380689743040",
+  phoneSecondaryDisplay: "0681270146",
+  phoneSecondaryHref: "tel:+380681270146",
   email: "ecofutureukr@gmail.com",
   address: {
     uk: "вул. Київська 12, Вишневе, Київська обл., 08132",

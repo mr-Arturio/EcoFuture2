@@ -2,8 +2,6 @@ import { Manrope } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { SiteFooter } from "@/components/layout/site-footer";
-import { SiteHeader } from "@/components/layout/site-header";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
@@ -57,11 +55,7 @@ export default async function LocaleLayout({
           <a className="skip-link" href="#content">
             {t("skip")}
           </a>
-          <SiteHeader />
-          <main id="content" className="flex-1">
-            {children}
-          </main>
-          <SiteFooter />
+          {children}
         </NextIntlClientProvider>
       </body>
     </html>

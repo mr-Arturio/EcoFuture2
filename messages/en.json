@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "siteName": "EcoFuture",
+    "homeTitle": "Paper cup manufacturer",
+    "homeDescription": "Production and sale of paper cups, plates, and picnic sets.",
+    "catalogueTitle": "Product Catalogue",
+    "catalogueDescription": "EcoFuture catalogue of paper cups, plates, and picnic sets.",
+    "contactTitle": "Contact",
+    "contactDescription": "EcoFuture contact details.",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The requested page does not exist."
+  },
+  "nav": {
+    "catalogue": "Product Catalogue",
+    "contact": "Contact",
+    "language": "Language",
+    "uk": "Українська",
+    "en": "English",
+    "skip": "Skip to content"
+  },
+  "home": {
+    "eyebrow": "EcoFuture",
+    "heading": "Paper cup manufacturer",
+    "body": "Phase 1 foundation. The full homepage will be designed in the next phase.",
+    "catalogueCta": "Product Catalogue",
+    "contactCta": "Contact"
+  },
+  "catalogue": {
+    "heading": "Product Catalogue",
+    "intro": "Current range from the live site. Descriptions and specifications still need confirmation.",
+    "empty": "There are no products in this category.",
+    "specsIncomplete": "Specifications need confirmation.",
+    "back": "All products"
+  },
+  "product": {
+    "volumes": "Volume",
+    "construction": "Construction",
+    "singleWall": "Single-wall",
+    "doubleWall": "Double-wall",
+    "corrugated": "Corrugated",
+    "category": "Category"
+  },
+  "contact": {
+    "heading": "Contact",
+    "intro": "The contact form will be added later. Verified details from the current site are listed below.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Hours"
+  },
+  "footer": {
+    "note": "Production and sale of paper packaging."
+  },
+  "notFound": {
+    "heading": "Page not found",
+    "body": "Check the address or return to the catalogue.",
+    "home": "Back to home"
+  }
+}

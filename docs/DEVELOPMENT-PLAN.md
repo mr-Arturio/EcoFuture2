@@ -8,18 +8,20 @@ Done in this phase:
 
 ## Phase 2 — Design direction
 
-Exploration complete, pending joint review. Do not promote a concept yet.
+Exploration complete, pending Balanced review. Do not promote a concept yet.
 
 - Wrote `docs/DESIGN-RESEARCH.md`
 - Built isolated Natural-led, Balanced, and Modern-led prototypes under `/prototypes/`
 - Reviewed the concepts at 360, 390, 768, 1024, and 1440px in Ukrainian and English
 - Refined the three prototypes toward Vibrant Natural Premium + Modern Glass after visual feedback
-- Recommended Balanced, without replacing the Phase 1 production shells
+- Chose Natural-led and Balanced, retired Modern-led, and built an isolated Hybrid prototype
+- Chose Balanced as the remaining prototype, retired Natural-led and Hybrid, and polished the Balanced homepage, catalogue, and product pages
 - Recorded confirmed business decisions in `docs/DECISIONS.md` and `docs/CONTENT-INVENTORY.md`
+- Captured hybrid review artifacts in `docs/hybrid-review/`
 
 Still open after review:
 
-- Approve or revise the recommended direction
+- Approve or revise Balanced before replacing any production page
 - Choose the replacement catalogue URL for `/shop/` before catalogue implementation
 
 ## Phase 3 — Catalogue and content

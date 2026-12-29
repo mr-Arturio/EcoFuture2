@@ -1,5 +1,110 @@
 # AI work log
 
+## 2026-12-26 — Balanced finishing pass
+
+Refined the Balanced prototype for visual review. Production pages were not replaced.
+
+- Tightened header controls, kept Viber on the published phone, and hid Facebook and Instagram until real destinations exist
+- Rebuilt the footer into a contact band with brand, legal name, phones, email, address, and hours
+- Refined homepage rhythm, shortened collection captions from the published product names, and kept the layered hero and collection colours
+- Server-rendered the catalogue mosaic, filters, and product grid; applied `?filter=` after load without switching the route to dynamic rendering
+- Split category and collection filters, with compact horizontal rows on mobile
+- Changed the product action to wholesale pricing inquiry, pointing at contacts, the published phone, and email
+- Removed unused Natural, Modern, and Hybrid CSS
+- Did not promote a design, commit, or deploy
+
+### Verification
+
+- Captured before and after screenshots of homepage, catalogue, filtered catalogue, complete-spec product, minimal-spec product, mobile navigation, and footer at 390px and 1440px in Ukrainian and English
+- Reviewed 360, 390, 768, 1024, and 1440px
+- Catalogue HTML without JavaScript still includes the mosaic, filters, and full product list
+- Filtered deep links, language switching, back/forward, invalid filters, and return from a filtered product were checked on the production build
+- Keyboard navigation, overflow, 200% zoom, reduced motion, and throttled cold loads were checked
+- `npm run lint` passed
+- `npm run typecheck` passed
+- `npm run build` passed: 125 static pages
+- `npm run test:e2e` passed: 9 Playwright tests
+- Local production Lighthouse on `http://127.0.0.1:3001`: homepage 92 / 100 / 100, catalogue 91 / 100 / 100, filtered catalogue 94 / 100 / 100, kraft cup 97 / 100 / 100; CLS 0 on those runs
+- Production `/` remains the Phase 1 shell
+
+## 2026-12-24 — Balanced header navigation
+
+Updated the Balanced prototype header for review. Production pages were not replaced.
+
+- Replaced the full language names with a UA/EN toggle
+- Added Facebook, Instagram, and Viber icons beside the toggle
+- Made the logo larger
+- Kept catalogue filters when switching language
+- Left Facebook and Instagram unlinked because the live header hrefs are empty and no official profile URLs were verified
+- Linked Viber to the published company phone
+- Did not promote a design, commit, or deploy
+
+### Verification
+
+- Rechecked Balanced homepage, catalogue, and product headers at 360, 390, 768, 1024, and 1440px in Ukrainian and English
+- Production `/` still uses the Phase 1 header
+- `npm run lint` passed
+- `npm run typecheck` passed
+- `npm run build` passed: 125 static pages
+- `npm run test:e2e` passed: 9 Playwright tests
+
+## 2026-12-23 — Balanced prototype polish
+
+Kept Balanced as the only prototype and polished it for review. Production pages were not replaced.
+
+- Redirected `/prototypes/` to Balanced and retired Natural-led and Hybrid
+- Removed the concept picker
+- Added homepage contact action, separate Rainbow and plate rows, and a moss partners band
+- Replaced catalogue product chips with real category and collection filters
+- Hid truncated spec lines, showed construction when present, and added a product contact action
+- Did not promote a design, commit, or deploy
+
+### Verification
+
+- Rechecked Balanced homepage, catalogue, and product pages at 360, 390, 768, 1024, and 1440px in Ukrainian and English
+- `npm run lint` passed
+- `npm run typecheck` passed
+- `npm run build` passed: 125 static pages, including Balanced prototype routes
+- `npm run test:e2e` passed: 9 Playwright tests
+- Production `/` remains the Phase 1 shell
+
+## 2026-12-23 — Prototype header restyle
+
+Restyled Natural-led, Balanced, and Hybrid headers to the live EcoFuture bar.
+
+- Replaced floating sticky glass headers with a static full-width bar
+- Added logo, ochre phone, uppercase nav, and current-page highlight
+- Kept language switching; omitted unverified social links and an About page
+- Production pages remain the Phase 1 shell
+- Did not promote a design, commit, or deploy
+
+### Verification
+
+- Rechecked Natural-led, Balanced, and Hybrid headers on homepage, catalogue, and product pages at 360, 390, 768, 1024, and 1440px in Ukrainian and English
+- `npm run lint` passed
+- `npm run typecheck` passed
+- `npm run test:e2e` passed: 9 Playwright tests
+
+## 2026-12-23 — Hybrid Natural + Balanced prototype
+
+Built one isolated hybrid prototype for review. Production pages were not replaced.
+
+- Combined Natural-led identity with Balanced navigation, glass, and motion
+- Added hybrid homepage, catalogue with real filters, and product pages under `/prototypes/hybrid/`
+- Redirected `/prototypes/` to Hybrid and removed Modern-led from the picker
+- Kept Natural-led and Balanced available for comparison
+- Captured screenshots and a live navigation recording in `docs/hybrid-review/`
+- Did not promote a design, commit, or deploy
+
+### Verification
+
+- Reviewed hybrid, Natural-led, and Balanced at 360, 390, 768, 1024, and 1440px in Ukrainian and English
+- `npm run lint` passed
+- `npm run typecheck` passed
+- `npm run build` passed: 225 static pages, including SSG production and prototype routes
+- `npm run test:e2e` passed: 9 Playwright tests
+- Production `/` remains the Phase 1 shell
+
 ## 2026-12-22 — Vibrant Natural Premium refinement
 
 Refined the three Phase 2 prototypes after visual feedback that a blank, plain packaging-site direction was too empty for EcoFuture.

@@ -8,5 +8,5 @@ export default async function PrototypesIndexPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  redirect({ href: "/prototypes/natural/", locale });
+  redirect({ href: "/prototypes/balanced/", locale });
 }

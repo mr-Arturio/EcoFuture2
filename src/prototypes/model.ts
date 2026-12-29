@@ -1,11 +1,7 @@
-import { getProductBySlug, products } from "@/content";
+import { categories, getProductBySlug, products } from "@/content";
 import type { Locale, Product } from "@/types/catalogue";
 
-export const CONCEPTS = [
-  { id: "natural", name: "Natural-led", v: 1 },
-  { id: "balanced", name: "Balanced", v: 2 },
-  { id: "modern", name: "Modern-led", v: 3 },
-] as const;
+export const CONCEPTS = [{ id: "balanced", name: "Balanced", v: 2 }] as const;
 
 export type ConceptId = (typeof CONCEPTS)[number]["id"];
 
@@ -21,10 +17,10 @@ export const LIDS_IMAGE =
   "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/lids.webp";
 
 export const PARTNER_LOGOS = [
-  { src: "/partners/aurora.png", alt: "аврора_лого" },
-  { src: "/partners/papirus.svg", alt: "папірус_лого" },
-  { src: "/partners/epicentr.svg", alt: "Epicentrk" },
-  { src: "/partners/eko-market.png", alt: "ЕКО_МАРКЕТ" },
+  { src: "/partners/aurora.png", alt: "Аврора" },
+  { src: "/partners/papirus.svg", alt: "Папірус" },
+  { src: "/partners/epicentr.svg", alt: "Епіцентр" },
+  { src: "/partners/eko-market.png", alt: "ЕКО Маркет" },
 ] as const;
 
 export function isConceptId(value: string): value is ConceptId {
@@ -88,6 +84,49 @@ export function productTone(product: Product): ProductTone {
 
 export function getPlateProducts() {
   return products.filter((product) => product.categoryIds.includes("plates"));
+}
+
+const catalogueCollections = [
+  { id: "emotions", uk: "Емоції", en: "Emotions" },
+  { id: "rainbow", uk: "Веселка", en: "Rainbow" },
+  { id: "easter", uk: "Великдень", en: "Easter" },
+  { id: "year-of-the-horse", uk: "Рік Коня", en: "Year of the Horse" },
+  { id: "pixel", uk: "Піксель", en: "Pixel" },
+  { id: "fiesta", uk: "Фієста", en: "Fiesta" },
+  { id: "coffee", uk: "Coffee", en: "Coffee" },
+  { id: "chocolate", uk: "Шоколад", en: "Chocolate" },
+  { id: "owl", uk: "Сова", en: "Owl" },
+  { id: "deer", uk: "Олені", en: "Deer" },
+] as const;
+
+export function getCatalogueCategoryFilters(locale: Locale) {
+  return categories
+    .filter((category) => !category.parentId)
+    .map((category) => ({
+      id: category.id,
+      label: category.name[locale],
+    }));
+}
+
+export function getCatalogueCollectionFilters(locale: Locale) {
+  return catalogueCollections
+    .filter((collection) =>
+      products.some((product) => product.collectionIds.includes(collection.id)),
+    )
+    .map((collection) => ({
+      id: collection.id,
+      label: collection[locale],
+    }));
+}
+
+export function shortProductCaption(name: string) {
+  const match = name.match(/[“"][^”"]+[”"]\s+(.+)$/);
+  if (match?.[1]) return match[1];
+  const stripped = name
+    .replace(/^(Паперова Тарілка|Paper Plate)\s+/i, "")
+    .replace(/^[“"]|[”"]$/g, "")
+    .trim();
+  return stripped || name;
 }
 
 export function productImage(product: Product) {
@@ -161,6 +200,10 @@ export const claims = {
   contactCta: {
     uk: "Контакти",
     en: "Contact",
+  },
+  wholesaleCta: {
+    uk: "Запитати оптову ціну",
+    en: "Request wholesale pricing",
   },
   lids: {
     uk: "Кришки та супутні товари",

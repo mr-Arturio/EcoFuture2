@@ -1,6 +1,6 @@
 # Design
 
-Phase 1 established tokens, type, and accessibility foundations. Phase 2 explores **Vibrant Natural Premium + Modern Glass**. No production homepage, catalogue, or product composition is approved yet.
+Phase 1 established tokens, type, and accessibility foundations. Phase 2 explores **Vibrant Natural Premium + Modern Glass**. Balanced is the chosen prototype layout. No production homepage, catalogue, or product composition is approved yet.
 
 ## Combined direction
 
@@ -20,7 +20,7 @@ The desired direction is **Vibrant Natural Premium + Modern Glass**.
 
 **Modern Glass** is limited to interaction:
 
-- Floating translucent navigation
+- Static live-site-style navigation
 - Selective frosted surfaces
 - Layered product presentations
 - Subtle depth and shadows
@@ -104,48 +104,42 @@ Glass rules for exploration:
 - `prefers-reduced-transparency: reduce` makes glass surfaces solid and removes blur
 - `prefers-reduced-motion: reduce` disables prototype entrance motion
 
-Glass limits by concept:
+Glass limits:
 
-- Natural-led: floating navigation or one overlay only
-- Balanced: navigation plus selected interactive surfaces
-- Modern-led: floating nav, menus, and layered product presentation
+- Balanced: static live-site-style header with a larger logo, UA/EN toggle, and Viber; Facebook and Instagram stay hidden until real destinations exist; glass stays on selected interactive surfaces
 - Never a full-page glass skin
+
+## Balanced review language
+
+Balanced is the chosen prototype. Natural-led, Hybrid, and Modern-led are retired.
+
+Homepage is the primary brand experience: layered product stack, alternating ivory / forest / kraft / moss sections, and clear B2B catalogue and contact actions.
+
+Catalogue uses an editorial mosaic for featured products, then a structured grid with separate category and collection filters. The catalogue route stays statically generated. The first HTML includes the mosaic, filter links, and the full product grid. A small client island applies `?filter=` after load. Without JavaScript, the full catalogue remains visible.
+
+Product pages lead with large photography, then name, available specs, and a wholesale pricing inquiry. Collection tint is selective. Empty volume or construction fields are omitted. Incomplete or truncated spec lines stay unpublished, with the confirmation note. The inquiry action uses the existing contacts, published phones, and email.
 
 ## Phase 2 concepts
 
-These are isolated prototypes under `/prototypes/`. They are `noindex`, absent from the sitemap, and absent from production navigation. Production `/`, `/shop/`, `/product/...`, and `/product-category/...` remain the Phase 1 shells.
+The isolated prototype lives under `/prototypes/balanced/`. It is `noindex`, absent from the sitemap, and absent from production navigation. Production `/`, `/shop/`, `/product/...`, and `/product-category/...` remain the Phase 1 shells.
 
-Shared comparison set: Kraft Cup, Pixel, Emotions orange cup, kraft plate, white picnic set. All three use the live homepage heading, verified contacts including `ТОВ «УНАВА ФАСТ»` and `0681270146`, and reconfirmed manufacturing claims. Homepages also use Emotions, Rainbow, and plate photography so collection colours can carry the storytelling.
+`/prototypes/` redirects to Balanced. Natural-led, Hybrid, and Modern-led return not found.
 
-### Natural-led
+Shared comparison set: Kraft Cup, Pixel, Emotions orange cup, kraft plate, white picnic set. The prototypes use the live homepage heading, verified contacts including `ТОВ «УНАВА ФАСТ»` and `0681270146`, and reconfirmed manufacturing claims. Homepages also use Emotions, Rainbow, and plate photography so collection colours can carry the storytelling.
 
-Editorial, print-like, photography first. Floating ivory header. Large overlapping hero photos, dark forest claim band, Emotions / Rainbow / plate colour rows, kraft lids band, moss partners. Glass is limited to the header.
+Confirmed current and already approved for publication: legal name, second phone, live partner logos, lids image, and homepage manufacturing claims.
+
+Still unconfirmed and unpublished: certificate names, printing MOQ numbers, lid SKUs, prices, and invented specs.
 
 ### Balanced
 
-Equal weight on natural photography and modern interaction. Floating glass header, layered product stack, moss Emotions row, forest claim cards, Rainbow and plate colour band, kraft lids, glass product panel. Catalogue uses a featured mosaic, then remaining products.
-
-### Modern-led
-
-More immersive compositions. Floating pill navigation, dark forest hero with glass copy and colour orbs, tinted product rail, claim mosaic, Rainbow and plate band, kraft lids stage. Ivory, kraft, forest, and authentic photos remain the base.
+Equal weight on natural photography and modern interaction. Static header with a larger logo, phone, UA/EN toggle, Viber, and current-page highlight, layered product stack, moss Emotions row, forest claim cards, separate Rainbow and plate rows, kraft lids, glass product panel. Catalogue: featured mosaic, split category and collection filters, then a comparison grid. Product: large photo, glass information panel, available specs, and wholesale pricing inquiry. Footer: contact band with confirmed brand, phones, email, address, and hours.
 
 ## Recommendation, pending approval
 
-Recommend **Balanced** as the production direction after joint review.
+Review **Balanced** before any production page is replaced.
 
-Why:
-
-- It keeps Vibrant Natural Premium as the page surface and uses glass only where interaction needs it
-- Catalogue scanning stays clearer than Natural-led’s magazine layout or Modern-led’s caption overlays
-- Alternating collection, claim, and material sections give each band its own character without becoming a glass site
-- It can absorb Natural-led’s editorial type scale and Modern-led’s floating pill
-
-Do not promote any concept until that review.
-
-Worth borrowing if Balanced is approved:
-
-- From Natural-led: larger editorial heading scale, print-like catalogue lead, and collection colour rows
-- From Modern-led: the shorter floating pill proportions, dark immersive hero option, and desktop product-stage overlay
+Do not promote Balanced until that review.
 
 ## Design skills
 
@@ -165,9 +159,10 @@ Phase 2 prototypes use a small CSS set only:
 - Hero entrance: 280ms ease-out rise
 - Button press: 140ms scale
 - Card hover lift on fine pointers only
-- Mobile disclosure menu without decorative choreography
+- Mobile menu open and close
+- No continuous decorative animation and no repeated scroll reveals
 
-No motion library. Replay is available from the prototype picker. Reduced motion disables the entrance animation.
+No motion library. Reduced motion disables movement and keeps shorter opacity or colour changes where they still help.
 
 ## Accessibility baseline
 
@@ -189,12 +184,12 @@ Approved for Phase 1:
 - Foundation shell only
 - No final homepage design
 
-Proposed, pending Phase 2 review:
+Proposed, pending Balanced review:
 
 - Vibrant Natural Premium + Modern Glass as the combined direction
 - Complementary terracotta, golden ochre, and moss accents
 - Collection colours as visual storytelling
-- Balanced as the recommended concept
+- Balanced as the review candidate
 - Glass limits above
 - Later motion recipes based on the prototype CSS set
 - Brand personality wording

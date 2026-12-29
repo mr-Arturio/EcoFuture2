@@ -19,7 +19,8 @@ Status values: approved, proposed, deferred.
 - Contact-form destination inbox is `ecofutureukr@gmail.com`.
 - Do not copy the 2026 DOCX into `public/downloads/` until a later price-list decision.
 - Phase 1 is foundation only. No final homepage design.
-- Phase 2 explores three isolated Vibrant Natural Premium + Modern Glass concepts. Production pages stay the Phase 1 shells until a joint review.
+- Phase 2 explores isolated Vibrant Natural Premium + Modern Glass concepts. Production pages stay the Phase 1 shells until a joint review.
+- Balanced is the chosen prototype layout. Natural-led, Hybrid, and Modern-led are retired from review.
 - Project-level Emil Kowalski skills in `.agents/skills`, copied because git `symlinks=false`.
 
 ## Proposed
@@ -31,8 +32,7 @@ Status values: approved, proposed, deferred.
 - Remote WordPress images during Phase 1 and Phase 2 prototypes, except partner logos copied locally because direct hotlinking was blocked in Chromium
 - Vibrant Natural Premium + Modern Glass as the combined visual direction
 - Complementary terracotta, golden ochre, and moss accents, with collection colours used in storytelling
-- Balanced as the recommended Phase 2 concept, pending joint review
-- Borrow Natural-led editorial type scale, collection colour rows, and Modern-led floating-pill proportions if Balanced is approved
+- Balanced as the current review candidate, pending approval before any production page is replaced
 
 ## Deferred
 

@@ -27,14 +27,16 @@ function CatalogueProductLinkInner({
 }) {
   const searchParams = useSearchParams();
   const filter = activeFilter(searchParams.get("filter"), validIds);
-  const nextHref = filter ? `${href}?filter=${encodeURIComponent(filter)}` : href;
+  const nextHref = filter
+    ? `${href}?filter=${encodeURIComponent(filter)}`
+    : href;
   const categoryIds = categories?.split(" ").filter(Boolean) ?? [];
   const collectionIds = collections?.split(" ").filter(Boolean) ?? [];
   const hidden = Boolean(
     filter &&
-      categories &&
-      !categoryIds.includes(filter) &&
-      !collectionIds.includes(filter),
+    categories &&
+    !categoryIds.includes(filter) &&
+    !collectionIds.includes(filter),
   );
 
   return (

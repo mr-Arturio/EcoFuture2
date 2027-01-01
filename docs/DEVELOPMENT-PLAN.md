@@ -8,7 +8,7 @@ Done in this phase:
 
 ## Phase 2 — Design direction
 
-Exploration complete, pending Balanced review. Do not promote a concept yet.
+Exploration complete. Balanced was promoted, then rejected as thinner than the live product lines. Production keeps those product lines with a modern UI. Indexing and deploy remain later.
 
 - Wrote `docs/DESIGN-RESEARCH.md`
 - Built isolated Natural-led, Balanced, and Modern-led prototypes under `/prototypes/`
@@ -19,16 +19,17 @@ Exploration complete, pending Balanced review. Do not promote a concept yet.
 - Recorded confirmed business decisions in `docs/DECISIONS.md` and `docs/CONTENT-INVENTORY.md`
 - Captured hybrid review artifacts in `docs/hybrid-review/`
 
-Still open after review:
+Still open after the production rebuild:
 
-- Approve or revise Balanced before replacing any production page
-- Choose the replacement catalogue URL for `/shop/` before catalogue implementation
+- Choose the replacement catalogue URL for `/shop/` before a later catalogue URL change
+- Add the price-list file to `public/downloads/`
+- Contact form and email provider
 
 ## Phase 3 — Catalogue and content
 
 - Complete product copy after spec confirmation
-- Local media, alt text, downloads
-- About/manufacturing pages if approved
+- Price-list file, once supplied
+- Homepage About section is published from the live copy
 
 ## Phase 4 — Contact and launch prep
 

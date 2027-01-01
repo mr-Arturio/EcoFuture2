@@ -13,6 +13,8 @@
   "nav": {
     "catalogue": "Product Catalogue",
     "contact": "Contact",
+    "about": "About",
+    "price": "Download price list",
     "language": "Language",
     "uk": "Українська",
     "en": "English",
@@ -42,7 +44,7 @@
   },
   "contact": {
     "heading": "Contact",
-    "intro": "The contact form will be added later. Verified details from the current site are listed below.",
+    "intro": "Call or write. Verified EcoFuture contact details are listed below.",
     "phone": "Phone",
     "email": "Email",
     "address": "Address",

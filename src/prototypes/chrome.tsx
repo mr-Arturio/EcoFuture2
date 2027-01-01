@@ -32,7 +32,9 @@ export function ConceptFooter({
     <footer id="contacts" className={`proto-footer ${concept}-footer`}>
       <div className="balanced-wrap balanced-footer-grid">
         <div className="balanced-footer-brand">
-          <p className="natural-kicker natural-kicker-ochre">{labels.contacts[locale]}</p>
+          <p className="natural-kicker natural-kicker-ochre">
+            {labels.contacts[locale]}
+          </p>
           <p className="balanced-footer-name">EcoFuture</p>
           <p>{company.legalName}</p>
         </div>
@@ -44,13 +46,19 @@ export function ConceptFooter({
             </a>
           </p>
           <p>
-            <a className="balanced-footer-link" href={company.phoneSecondaryHref}>
+            <a
+              className="balanced-footer-link"
+              href={company.phoneSecondaryHref}
+            >
               {company.phoneSecondaryDisplay}
             </a>
           </p>
           <p className="balanced-footer-label">{labels.email[locale]}</p>
           <p>
-            <a className="balanced-footer-link" href={`mailto:${company.email}`}>
+            <a
+              className="balanced-footer-link"
+              href={`mailto:${company.email}`}
+            >
               {company.email}
             </a>
           </p>
@@ -59,7 +67,9 @@ export function ConceptFooter({
           <p className="balanced-footer-label">{labels.address[locale]}</p>
           <p>{company.address[locale]}</p>
           <p className="balanced-footer-label">{labels.hours[locale]}</p>
-          <p>{company.hours[locale]}</p>
+          {company.hours[locale].map((line) => (
+            <p key={line}>{line}</p>
+          ))}
         </div>
       </div>
     </footer>

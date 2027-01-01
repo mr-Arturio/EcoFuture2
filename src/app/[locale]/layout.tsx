@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
+import "../site.css";
 
 const manrope = Manrope({
   subsets: ["latin", "cyrillic"],

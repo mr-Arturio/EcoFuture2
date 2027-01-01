@@ -1,6 +1,6 @@
 # Design
 
-Phase 1 established tokens, type, and accessibility foundations. Phase 2 explores **Vibrant Natural Premium + Modern Glass**. Balanced is the chosen prototype layout. No production homepage, catalogue, or product composition is approved yet.
+Phase 1 established tokens, type, and accessibility foundations. Phase 2 explored **Vibrant Natural Premium + Modern Glass**. Balanced was promoted to production, then rejected because it dropped the live product lines. A later WordPress-led rebuild restored those product lines, then the homepage moved further from the WordPress template look. Production keeps the live product lines, URLs, and verified copy, with a modern UI. Indexing and deploy remain later launch steps.
 
 ## Combined direction
 
@@ -66,12 +66,12 @@ Approved tokens remain the primary identity:
 
 Complementary exploration accents, used selectively:
 
-| Accent         | Value     | Role                                      |
-| -------------- | --------- | ----------------------------------------- |
-| Terracotta     | `#C46A45` | Warm collection accent                    |
-| Golden ochre   | `#C4A15A` | Highlight, selected actions, warm bands   |
-| Moss           | `#6D7F4E` | Secondary green surfaces                  |
-| Deep forest    | `#17382B` | Dark sections and footers                 |
+| Accent       | Value     | Role                                    |
+| ------------ | --------- | --------------------------------------- |
+| Terracotta   | `#C46A45` | Warm collection accent                  |
+| Golden ochre | `#C4A15A` | Highlight, selected actions, warm bands |
+| Moss         | `#6D7F4E` | Secondary green surfaces                |
+| Deep forest  | `#17382B` | Dark sections and footers               |
 
 Text on ivory and white uses charcoal or forest. Do not put body text on sage, kraft, terracotta, ochre, or moss without checking contrast. Ochre kickers on light surfaces use a darker ochre; ochre on forest may stay brighter.
 
@@ -109,19 +109,19 @@ Glass limits:
 - Balanced: static live-site-style header with a larger logo, UA/EN toggle, and Viber; Facebook and Instagram stay hidden until real destinations exist; glass stays on selected interactive surfaces
 - Never a full-page glass skin
 
-## Balanced review language
+## Production language
 
-Balanced is the chosen prototype. Natural-led, Hybrid, and Modern-led are retired.
+The live WordPress site is the source of truth for product lines, URLs, and verified copy. Production pages keep those facts and merchandising lines. They do not copy the WordPress template UI.
 
-Homepage is the primary brand experience: layered product stack, alternating ivory / forest / kraft / moss sections, and clear B2B catalogue and contact actions.
+Homepage keeps the live product lines: a banner with overlapping square product preview cards, four benefits, cups/plates/sets preview cards, one New products block with Easter / Emotions / Fiesta / Pixel preview cards, order CTA, quality copy, About, partners, and contacts. Heading wrap stays word-based. The contact form stays later.
 
-Catalogue uses an editorial mosaic for featured products, then a structured grid with separate category and collection filters. The catalogue route stays statically generated. The first HTML includes the mosaic, filter links, and the full product grid. A small client island applies `?filter=` after load. Without JavaScript, the full catalogue remains visible.
+Catalogue uses a category tree with counts and an even product grid. `/shop/` lists all products. Existing category URLs remain the shareable filtered views. Collections that already have live category URLs use those URLs. Other collections can filter `/shop/` after load. Without JavaScript, `/shop/` still shows the full product list.
 
-Product pages lead with large photography, then name, available specs, and a wholesale pricing inquiry. Collection tint is selective. Empty volume or construction fields are omitted. Incomplete or truncated spec lines stay unpublished, with the confirmation note. The inquiry action uses the existing contacts, published phones, and email.
+Product pages lead with a gallery of the local product photos, then name, published sizes, category links, order phone, price-list button, and related products. Empty volume or construction fields are omitted. Incomplete or truncated spec lines stay unpublished, with the confirmation note.
 
 ## Phase 2 concepts
 
-The isolated prototype lives under `/prototypes/balanced/`. It is `noindex`, absent from the sitemap, and absent from production navigation. Production `/`, `/shop/`, `/product/...`, and `/product-category/...` remain the Phase 1 shells.
+The isolated prototype remains under `/prototypes/balanced/` for comparison. It is `noindex`, absent from the sitemap, and absent from production navigation. Production pages keep the live product lines with a modern UI.
 
 `/prototypes/` redirects to Balanced. Natural-led, Hybrid, and Modern-led return not found.
 
@@ -133,13 +133,11 @@ Still unconfirmed and unpublished: certificate names, printing MOQ numbers, lid 
 
 ### Balanced
 
-Equal weight on natural photography and modern interaction. Static header with a larger logo, phone, UA/EN toggle, Viber, and current-page highlight, layered product stack, moss Emotions row, forest claim cards, separate Rainbow and plate rows, kraft lids, glass product panel. Catalogue: featured mosaic, split category and collection filters, then a comparison grid. Product: large photo, glass information panel, available specs, and wholesale pricing inquiry. Footer: contact band with confirmed brand, phones, email, address, and hours.
+Equal weight on natural photography and modern interaction. Static header with a larger logo, phone, UA/EN toggle, Viber, About, price-list button, and current-page highlight, layered product stack, moss Emotions row, forest claim cards, separate Rainbow and plate rows, kraft lids, homepage About copy, glass product panel. Catalogue: filter rail and even product grid. Product: large photo, glass information panel, available specs, and wholesale pricing inquiry. Footer: contact band with confirmed brand, phones, email, address, hours, and price-list button.
 
-## Recommendation, pending approval
+## Production status
 
-Review **Balanced** before any production page is replaced.
-
-Do not promote Balanced until that review.
+Production keeps the live product lines and verified copy, with a modern UI rather than a WordPress template look. The earlier Balanced editorial production build was rejected for dropping those product lines. Indexing, deploy, the contact form, and the price-list file remain later steps.
 
 ## Design skills
 
@@ -152,9 +150,7 @@ Project-level Emil Kowalski skills live in `.agents/skills/` for Cursor. Read th
 
 ## Motion
 
-Phase 1 production shells still use no decorative animation.
-
-Phase 2 prototypes use a small CSS set only:
+Production pages and the remaining Balanced prototype use a small CSS set only:
 
 - Hero entrance: 280ms ease-out rise
 - Button press: 140ms scale
@@ -177,19 +173,19 @@ No motion library. Reduced motion disables movement and keeps shorter opacity or
 
 ## Approved vs proposed
 
-Approved for Phase 1:
+Approved:
 
 - Palette
 - Manrope
-- Foundation shell only
-- No final homepage design
-
-Proposed, pending Balanced review:
-
-- Vibrant Natural Premium + Modern Glass as the combined direction
+- Modern production layout for homepage, catalogue, product, category, and contact pages
+- Live product lines, URLs, and verified copy as the production source of truth
 - Complementary terracotta, golden ochre, and moss accents
 - Collection colours as visual storytelling
-- Balanced as the review candidate
 - Glass limits above
-- Later motion recipes based on the prototype CSS set
+
+Still later:
+
+- Contact form
+- Price-list file
+- Indexing and deploy
 - Brand personality wording

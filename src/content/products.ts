@@ -19,11 +19,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2026/01/Photoroom_20260130_181347.jpg",
+        src: "/products/2313.jpg",
         sourceId: 2313,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2026/01/Photoroom_20260130_181409.jpg",
+        src: "/products/2314.jpg",
         sourceId: 2314,
       },
     ],
@@ -48,11 +48,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2026/01/Photoroom_20260130_181112.jpg",
+        src: "/products/2315.jpg",
         sourceId: 2315,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2026/01/Photoroom_20260130_181146.jpg",
+        src: "/products/2316.jpg",
         sourceId: 2316,
       },
     ],
@@ -77,15 +77,15 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/стака_великдень_2_1.jpg",
+        src: "/products/2209.jpg",
         sourceId: 2209,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/стака_великдень_2_2.jpg",
+        src: "/products/2210.jpg",
         sourceId: 2210,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/стака_великдень_2_3.jpg",
+        src: "/products/2211.jpg",
         sourceId: 2211,
       },
     ],
@@ -110,11 +110,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/стакан_великдень1.jpg",
+        src: "/products/2206.jpg",
         sourceId: 2206,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/стакан_великдень2.jpg",
+        src: "/products/2207.jpg",
         sourceId: 2207,
       },
     ],
@@ -139,15 +139,15 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/тарілка_крафт1.jpg",
+        src: "/products/2193.jpg",
         sourceId: 2193,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/тарілка_крафт2.jpg",
+        src: "/products/2194.jpg",
         sourceId: 2194,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/тарілка_крафт3.jpg",
+        src: "/products/2195.jpg",
         sourceId: 2195,
       },
     ],
@@ -172,11 +172,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/тарілка_біла2.jpg",
+        src: "/products/2190.jpg",
         sourceId: 2190,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/тарілка_біла3.jpg",
+        src: "/products/2191.jpg",
         sourceId: 2191,
       },
     ],
@@ -201,19 +201,19 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/1.webp",
+        src: "/products/2067.webp",
         sourceId: 2067,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/2.webp",
+        src: "/products/2068.webp",
         sourceId: 2068,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/3.webp",
+        src: "/products/2069.webp",
         sourceId: 2069,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/4-1.webp",
+        src: "/products/2070.webp",
         sourceId: 2070,
       },
     ],
@@ -238,7 +238,7 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/набір3-3.jpg",
+        src: "/products/2171.jpg",
         sourceId: 2171,
       },
     ],
@@ -263,11 +263,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/набір2-3.jpg",
+        src: "/products/2170.jpg",
         sourceId: 2170,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/набір1-3.jpg",
+        src: "/products/2169.jpg",
         sourceId: 2169,
       },
     ],
@@ -292,11 +292,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції6.jpg",
+        src: "/products/2159.jpg",
         sourceId: 2159,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції_група.jpg",
+        src: "/products/2152.jpg",
         sourceId: 2152,
       },
     ],
@@ -321,15 +321,15 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції2-3.jpg",
+        src: "/products/2154.jpg",
         sourceId: 2154,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції3шт.jpg",
+        src: "/products/2156.jpg",
         sourceId: 2156,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції_група.jpg",
+        src: "/products/2152.jpg",
         sourceId: 2152,
       },
     ],
@@ -354,11 +354,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції4-3.jpg",
+        src: "/products/2157.jpg",
         sourceId: 2157,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції_група.jpg",
+        src: "/products/2152.jpg",
         sourceId: 2152,
       },
     ],
@@ -383,15 +383,15 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції5-2.jpg",
+        src: "/products/2158.jpg",
         sourceId: 2158,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції3шт.jpg",
+        src: "/products/2156.jpg",
         sourceId: 2156,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції_група.jpg",
+        src: "/products/2152.jpg",
         sourceId: 2152,
       },
     ],
@@ -416,15 +416,15 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції1-3.jpg",
+        src: "/products/2153.jpg",
         sourceId: 2153,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції3шт.jpg",
+        src: "/products/2156.jpg",
         sourceId: 2156,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/емоції_група.jpg",
+        src: "/products/2152.jpg",
         sourceId: 2152,
       },
     ],
@@ -449,23 +449,23 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/4-2.webp",
+        src: "/products/2075.webp",
         sourceId: 2075,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/1-1.webp",
+        src: "/products/2072.webp",
         sourceId: 2072,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/3-1.webp",
+        src: "/products/2074.webp",
         sourceId: 2074,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/2-1.webp",
+        src: "/products/2073.webp",
         sourceId: 2073,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/5-1.webp",
+        src: "/products/2076.webp",
         sourceId: 2076,
       },
     ],
@@ -490,23 +490,23 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/3-1.webp",
+        src: "/products/2074.webp",
         sourceId: 2074,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/1-1.webp",
+        src: "/products/2072.webp",
         sourceId: 2072,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/4-2.webp",
+        src: "/products/2075.webp",
         sourceId: 2075,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/2-1.webp",
+        src: "/products/2073.webp",
         sourceId: 2073,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/5-1.webp",
+        src: "/products/2076.webp",
         sourceId: 2076,
       },
     ],
@@ -531,11 +531,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/coffee2.jpg",
+        src: "/products/2135.jpg",
         sourceId: 2135,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/coffee1.jpg",
+        src: "/products/2134.jpg",
         sourceId: 2134,
       },
     ],
@@ -560,11 +560,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/піксель1-3.jpg",
+        src: "/products/2130.jpg",
         sourceId: 2130,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/піксель2-3.jpg",
+        src: "/products/2131.jpg",
         sourceId: 2131,
       },
     ],
@@ -589,7 +589,7 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/крафт_сова.jpg",
+        src: "/products/2100.jpg",
         sourceId: 2100,
       },
     ],
@@ -614,11 +614,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/крафт2-3.webp",
+        src: "/products/2099.webp",
         sourceId: 2099,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/крафт.webp",
+        src: "/products/2098.webp",
         sourceId: 2098,
       },
     ],
@@ -643,11 +643,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/1-2.webp",
+        src: "/products/2089.webp",
         sourceId: 2089,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/2-2.webp",
+        src: "/products/2090.webp",
         sourceId: 2090,
       },
     ],
@@ -672,23 +672,23 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/1-1.webp",
+        src: "/products/2072.webp",
         sourceId: 2072,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/4-2.webp",
+        src: "/products/2075.webp",
         sourceId: 2075,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/3-1.webp",
+        src: "/products/2074.webp",
         sourceId: 2074,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/2-1.webp",
+        src: "/products/2073.webp",
         sourceId: 2073,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/5-1.webp",
+        src: "/products/2076.webp",
         sourceId: 2076,
       },
     ],
@@ -713,11 +713,11 @@ export const products: Product[] = [
     },
     images: [
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/фієста2-4.jpg",
+        src: "/products/2125.jpg",
         sourceId: 2125,
       },
       {
-        src: "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/фієста1-4.jpg",
+        src: "/products/2124.jpg",
         sourceId: 2124,
       },
     ],

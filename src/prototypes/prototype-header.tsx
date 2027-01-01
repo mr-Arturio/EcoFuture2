@@ -50,8 +50,18 @@ export function PrototypeHeader({
     <header className="proto-site-header">
       <div className="proto-site-header-inner">
         <div className="proto-site-header-brand">
-          <Link href={homeHref} className="proto-site-brand" aria-label="EcoFuture">
-            <Image src="/brand/logo.webp" alt="EcoFuture" width={96} height={96} priority />
+          <Link
+            href={homeHref}
+            className="proto-site-brand"
+            aria-label="EcoFuture"
+          >
+            <Image
+              src="/brand/logo.webp"
+              alt="EcoFuture"
+              width={96}
+              height={96}
+              priority
+            />
           </Link>
           <a className="proto-site-phone" href={company.phoneHref}>
             {company.phoneDisplay}
@@ -62,7 +72,10 @@ export function PrototypeHeader({
             <Link href={homeHref} aria-current={onHome ? "page" : undefined}>
               {labels.home[locale]}
             </Link>
-            <Link href={catalogueHref} aria-current={onProducts ? "page" : undefined}>
+            <Link
+              href={catalogueHref}
+              aria-current={onProducts ? "page" : undefined}
+            >
               {labels.products[locale]}
             </Link>
             <a href="#contacts">{labels.contact[locale]}</a>

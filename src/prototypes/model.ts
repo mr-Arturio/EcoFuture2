@@ -13,8 +13,7 @@ export const SHARED_PRODUCT_SLUGS = [
   "набір-для-пікніку-білий",
 ] as const;
 
-export const LIDS_IMAGE =
-  "https://www.ecofuture.com.ua/wp-content/uploads/2025/04/lids.webp";
+export const LIDS_IMAGE = "/products/lids.webp";
 
 export const PARTNER_LOGOS = [
   { src: "/partners/aurora.png", alt: "Аврора" },
@@ -54,7 +53,9 @@ export function getHeroProduct() {
 }
 
 export function getCollectionProducts(collectionId: string) {
-  return products.filter((product) => product.collectionIds.includes(collectionId));
+  return products.filter((product) =>
+    product.collectionIds.includes(collectionId),
+  );
 }
 
 export function getProductBySlugSafe(slug: string) {
@@ -65,18 +66,20 @@ export type ProductTone = "terracotta" | "ochre" | "moss" | "forest" | "kraft";
 
 export function productTone(product: Product): ProductTone {
   const text = `${product.name.uk} ${product.name.en}`.toLowerCase();
-  if (
-    /помаранч|orange|червон|red|фієста|fiesta|великдень|easter/.test(text)
-  ) {
+  if (/помаранч|orange|червон|red|фієста|fiesta|великдень|easter/.test(text)) {
     return "terracotta";
   }
-  if (/жовт|yellow|coffee|шоколад|chocolate|крафт|kraft|пікнік|picnic/.test(text)) {
+  if (
+    /жовт|yellow|coffee|шоколад|chocolate|крафт|kraft|пікнік|picnic/.test(text)
+  ) {
     return "ochre";
   }
   if (/зелен|green|бірюз|turquoise|сова|owl|олен|deer/.test(text)) {
     return "moss";
   }
-  if (/син|blue|фіолет|purple|чорн|black|сір|grey|gray|піксел|pixel/.test(text)) {
+  if (
+    /син|blue|фіолет|purple|чорн|black|сір|grey|gray|піксел|pixel/.test(text)
+  ) {
     return "forest";
   }
   return "kraft";

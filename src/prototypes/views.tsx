@@ -53,7 +53,13 @@ function PartnerRow() {
       {PARTNER_LOGOS.map((logo) => (
         // Live partner marks include SVG files that next/image does not serve.
         // eslint-disable-next-line @next/next/no-img-element
-        <img key={logo.src} src={logo.src} alt={logo.alt} width={88} height={88} />
+        <img
+          key={logo.src}
+          src={logo.src}
+          alt={logo.alt}
+          width={88}
+          height={88}
+        />
       ))}
     </div>
   );
@@ -71,7 +77,10 @@ function collectionLabel(
   return labels[key][locale];
 }
 
-function constructionLabel(locale: Locale, value: Product["construction"][number]) {
+function constructionLabel(
+  locale: Locale,
+  value: Product["construction"][number],
+) {
   const labels = {
     "single-wall": { uk: "Одношаровий", en: "Single-wall" },
     "double-wall": { uk: "Двошаровий", en: "Double-wall" },
@@ -84,7 +93,8 @@ function usableSummary(product: Product, locale: Locale) {
   const text = product.summary[locale].trim();
   if (!text) return null;
   if (/[:：–-]\s*$/.test(text)) return null;
-  if (/incomplete|need confirmation|потребують підтвердження/i.test(text)) return null;
+  if (/incomplete|need confirmation|потребують підтвердження/i.test(text))
+    return null;
   return text;
 }
 
@@ -103,7 +113,9 @@ function Specs({ product, locale }: { product: Product; locale: Locale }) {
       {product.construction.length > 0 ? (
         <p>
           <span>{locale === "uk" ? "Конструкція" : "Construction"}</span>
-          {product.construction.map((item) => constructionLabel(locale, item)).join(", ")}
+          {product.construction
+            .map((item) => constructionLabel(locale, item))
+            .join(", ")}
         </p>
       ) : null}
       {product.specsIncomplete ? (
@@ -163,7 +175,10 @@ function BalancedHome({ locale }: { locale: Locale }) {
             <h1>{claims.heading[locale]}</h1>
             <p className="balanced-lead">{claims.intro[locale]}</p>
             <div className="proto-actions">
-              <Link className="proto-btn proto-btn-ochre" href={prototypeCatalogue("balanced")}>
+              <Link
+                className="proto-btn proto-btn-ochre"
+                href={prototypeCatalogue("balanced")}
+              >
                 {claims.catalogueCta[locale]}
               </Link>
               <a className="proto-btn proto-btn-ghost" href="#contacts">
@@ -208,7 +223,9 @@ function BalancedHome({ locale }: { locale: Locale }) {
 
       <section className="section-forest balanced-claims">
         <div className="balanced-wrap">
-          <p className="natural-kicker natural-kicker-ochre">{claims.quality[locale]}</p>
+          <p className="natural-kicker natural-kicker-ochre">
+            {claims.quality[locale]}
+          </p>
           <h2>{claims.maker[locale]}</h2>
           <div className="balanced-claim-grid">
             {[
@@ -359,10 +376,14 @@ function BalancedProduct({
   product: Product;
 }) {
   return (
-    <div className={`proto-root balanced product-wash tone-${productTone(product)}`}>
+    <div
+      className={`proto-root balanced product-wash tone-${productTone(product)}`}
+    >
       <ConceptHeader concept="balanced" locale={locale} />
       <article className="balanced-product balanced-wrap">
-        <div className={`balanced-card-photo balanced-product-photo tone-${productTone(product)}`}>
+        <div
+          className={`balanced-card-photo balanced-product-photo tone-${productTone(product)}`}
+        >
           <Photo
             src={productImage(product)}
             alt={product.name[locale]}
@@ -381,7 +402,10 @@ function BalancedProduct({
             <a className="balanced-product-phone" href={company.phoneHref}>
               {company.phoneDisplay}
             </a>
-            <a className="balanced-product-phone" href={`mailto:${company.email}`}>
+            <a
+              className="balanced-product-phone"
+              href={`mailto:${company.email}`}
+            >
               {company.email}
             </a>
           </div>

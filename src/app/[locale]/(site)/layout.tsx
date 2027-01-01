@@ -14,11 +14,13 @@ export default async function SiteLayout({
 
   return (
     <>
-      <SiteHeader />
-      <main id="content" className="flex-1">
-        {children}
-      </main>
-      <SiteFooter />
+      <div className="site-root site">
+        <SiteHeader />
+        <main id="content" className="flex-1">
+          {children}
+        </main>
+        <SiteFooter />
+      </div>
     </>
   );
 }

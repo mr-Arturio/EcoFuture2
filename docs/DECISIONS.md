@@ -19,8 +19,11 @@ Status values: approved, proposed, deferred.
 - Contact-form destination inbox is `ecofutureukr@gmail.com`.
 - Do not copy the 2026 DOCX into `public/downloads/` until a later price-list decision.
 - Phase 1 is foundation only. No final homepage design.
-- Phase 2 explores isolated Vibrant Natural Premium + Modern Glass concepts. Production pages stay the Phase 1 shells until a joint review.
-- Balanced is the chosen prototype layout. Natural-led, Hybrid, and Modern-led are retired from review.
+- Phase 2 explored isolated Vibrant Natural Premium + Modern Glass concepts.
+- Balanced was the production layout after Phase 2. The later WordPress-led rebuild replaced that editorial production layout.
+- Production pages keep the live product lines, URLs, and verified copy, with a modern UI rather than a WordPress template look. Live WordPress stays untouched.
+- Keep `/shop/` as the catalogue URL until a replacement URL and 301 are chosen.
+- Show a price-list button now. Add the file to `public/downloads/` later. Do not invent a download URL before the file exists.
 - Project-level Emil Kowalski skills in `.agents/skills`, copied because git `symlinks=false`.
 
 ## Proposed
@@ -29,10 +32,8 @@ Status values: approved, proposed, deferred.
 - 308 `/contact-us/` → `/contact/` and `/store/` → `/shop/`
 - 410 for cart, checkout, account, and empty leftover pages
 - 404 for `/about-us/` until a real about page exists
-- Remote WordPress images during Phase 1 and Phase 2 prototypes, except partner logos copied locally because direct hotlinking was blocked in Chromium
 - Vibrant Natural Premium + Modern Glass as the combined visual direction
 - Complementary terracotta, golden ochre, and moss accents, with collection colours used in storytelling
-- Balanced as the current review candidate, pending approval before any production page is replaced
 
 ## Deferred
 
@@ -41,4 +42,3 @@ Status values: approved, proposed, deferred.
 - Replacement catalogue URL for `/shop/` and the `/shop/` 301
 - GitHub remote and Vercel project
 - Production indexing
-- Final homepage, catalogue, and product implementation

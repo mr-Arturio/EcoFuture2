@@ -1,8 +1,9 @@
-import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { company } from "@/content/company";
+import { asLocale, claims, homeContent } from "@/lib/site-content";
 import { buildPageMetadata } from "@/lib/seo";
 import type { AppLocale } from "@/i18n/routing";
-import type { Locale } from "@/types/catalogue";
+import { PriceListButton } from "@/components/layout/price-list-button";
 
 export async function generateMetadata({
   params,
@@ -28,38 +29,81 @@ export default async function ContactPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("contact");
-  const typedLocale = ((await getLocale()) as Locale) ?? (locale as Locale);
+  const typedLocale = asLocale(locale);
 
   return (
-    <section className="mx-auto flex max-w-3xl flex-col gap-6 px-[var(--space-page)] py-12">
-      <h1 className="text-3xl font-semibold">{t("heading")}</h1>
-      <p className="text-[var(--color-muted)]">{t("intro")}</p>
-      <dl className="grid gap-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-white p-6">
-        <div>
-          <dt className="text-sm text-[var(--color-muted)]">{t("phone")}</dt>
-          <dd>
-            <a href={company.phoneHref}>{company.phoneDisplay}</a>
-          </dd>
-        </div>
-        <div>
-          <dt className="text-sm text-[var(--color-muted)]">{t("email")}</dt>
-          <dd>
-            <a href={`mailto:${company.email}`}>{company.email}</a>
-          </dd>
-        </div>
-        <div>
-          <dt className="text-sm text-[var(--color-muted)]">{t("address")}</dt>
-          <dd>
-            <a href={company.mapUrl} rel="noreferrer">
-              {company.address[typedLocale]}
+    <section className="balanced-contact-page">
+      <div className="balanced-wrap">
+        <p className="natural-kicker">{claims.contactCta[typedLocale]}</p>
+        <h1>{t("heading")}</h1>
+        <p>{t("intro")}</p>
+        <div className="site-contact-grid">
+          <div className="balanced-panel balanced-contact-card">
+            <p>
+              <strong>{company.brand}</strong>
+              <br />
+              {company.legalName}
+            </p>
+            <p>
+              {t("phone")}
+              <br />
+              <a className="balanced-product-phone" href={company.phoneHref}>
+                {company.phoneDisplay}
+              </a>
+              <br />
+              <a
+                className="balanced-product-phone"
+                href={company.phoneSecondaryHref}
+              >
+                {company.phoneSecondaryDisplay}
+              </a>
+            </p>
+            <p>
+              {t("email")}
+              <br />
+              <a
+                className="balanced-product-phone"
+                href={`mailto:${company.email}`}
+              >
+                {company.email}
+              </a>
+            </p>
+            <p>
+              {t("address")}
+              <br />
+              <a
+                className="balanced-product-phone"
+                href={company.mapUrl}
+                rel="noreferrer"
+              >
+                {company.address[typedLocale]}
+              </a>
+            </p>
+            <p>
+              {t("hours")}
+              <br />
+              {company.hours[typedLocale][0]}
+              <br />
+              {company.hours[typedLocale][1]}
+            </p>
+            <PriceListButton
+              locale={typedLocale}
+              className="proto-btn proto-btn-forest"
+            />
+          </div>
+          <div className="site-map-card">
+            <h2>{homeContent.findUs[typedLocale]}</h2>
+            <p>{company.address[typedLocale]}</p>
+            <a
+              className="proto-btn proto-btn-ochre"
+              href={company.mapUrl}
+              rel="noreferrer"
+            >
+              {homeContent.mapCta[typedLocale]}
             </a>
-          </dd>
+          </div>
         </div>
-        <div>
-          <dt className="text-sm text-[var(--color-muted)]">{t("hours")}</dt>
-          <dd>{company.hours[typedLocale]}</dd>
-        </div>
-      </dl>
+      </div>
     </section>
   );
 }

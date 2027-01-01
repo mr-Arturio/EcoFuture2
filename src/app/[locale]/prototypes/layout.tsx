@@ -10,5 +10,9 @@ export default function PrototypesLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <main id="content" className="flex-1">{children}</main>;
+  return (
+    <main id="content" className="flex-1">
+      {children}
+    </main>
+  );
 }

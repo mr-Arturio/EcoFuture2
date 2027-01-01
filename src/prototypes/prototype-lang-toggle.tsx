@@ -13,23 +13,25 @@ function localeHref(pathname: string, search: string) {
   return search ? `${pathname}?${search}` : pathname;
 }
 
-function LangToggleLinks({
-  locale,
-  href,
-}: {
-  locale: Locale;
-  href: string;
-}) {
+function LangToggleLinks({ locale, href }: { locale: Locale; href: string }) {
   return (
     <div
       className="proto-lang-toggle"
       role="navigation"
       aria-label={labels.language[locale]}
     >
-      <Link href={href} locale="uk" aria-current={locale === "uk" ? "page" : undefined}>
+      <Link
+        href={href}
+        locale="uk"
+        aria-current={locale === "uk" ? "page" : undefined}
+      >
         UA
       </Link>
-      <Link href={href} locale="en" aria-current={locale === "en" ? "page" : undefined}>
+      <Link
+        href={href}
+        locale="en"
+        aria-current={locale === "en" ? "page" : undefined}
+      >
         EN
       </Link>
     </div>

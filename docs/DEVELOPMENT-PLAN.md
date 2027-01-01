@@ -8,15 +8,28 @@ Done in this phase:
 
 ## Phase 2 — Design direction
 
-- Homepage exploration
-- Catalogue and product page visual design
-- Confirm outstanding content questions
+Exploration complete. Balanced was promoted, then rejected as thinner than the live product lines. Production keeps those product lines with a modern UI. Indexing and deploy remain later.
+
+- Wrote `docs/DESIGN-RESEARCH.md`
+- Built isolated Natural-led, Balanced, and Modern-led prototypes under `/prototypes/`
+- Reviewed the concepts at 360, 390, 768, 1024, and 1440px in Ukrainian and English
+- Refined the three prototypes toward Vibrant Natural Premium + Modern Glass after visual feedback
+- Chose Natural-led and Balanced, retired Modern-led, and built an isolated Hybrid prototype
+- Chose Balanced as the remaining prototype, retired Natural-led and Hybrid, and polished the Balanced homepage, catalogue, and product pages
+- Recorded confirmed business decisions in `docs/DECISIONS.md` and `docs/CONTENT-INVENTORY.md`
+- Captured hybrid review artifacts in `docs/hybrid-review/`
+
+Still open after the production rebuild:
+
+- Choose the replacement catalogue URL for `/shop/` before a later catalogue URL change
+- Add the price-list file to `public/downloads/`
+- Contact form and email provider
 
 ## Phase 3 — Catalogue and content
 
 - Complete product copy after spec confirmation
-- Local media, alt text, downloads
-- About/manufacturing pages if approved
+- Price-list file, once supplied
+- Homepage About section is published from the live copy
 
 ## Phase 4 — Contact and launch prep
 

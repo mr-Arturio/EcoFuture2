@@ -1,5 +1,9 @@
 # AI work log
 
+## 2026-12-31 — Unused image cleanup
+
+Removed leftover review screenshots, the unused coffee-splash and About photos, and the default Next.js starter SVGs. Product, brand, partner, and current homepage images stayed in place.
+
 ## 2026-12-31 — Footer logo
 
 The footer contact block now uses the same EcoFuture logo as the header.

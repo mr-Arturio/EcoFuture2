@@ -30,13 +30,6 @@ The catalogue route stays static. A static page cannot change HTML from `?filter
 
 Category and collection filters remain mutually exclusive. One `?filter=` value is active at a time.
 
-## Screenshots
-
-Before: [`docs/hybrid-review/before/`](before/)
-After: [`docs/hybrid-review/after/`](after/)
-
-Captured at 390px and 1440px in Ukrainian and English for homepage, catalogue, filtered catalogue, kraft cup, kraft plate, mobile navigation, and footer.
-
 ## Verification
 
 - `npm run lint`, `npm run typecheck`, `npm run build` (125 static pages), `npm run test:e2e` (9 tests)

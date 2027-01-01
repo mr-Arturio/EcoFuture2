@@ -64,6 +64,7 @@ export default async function CategoryPage({
       locale={typedLocale}
       products={items}
       heading={category.name[typedLocale]}
+      returnHref={categoryHref(category.path)}
       activeCategoryId={category.id}
       activeCollectionId={activeCollectionId}
     />

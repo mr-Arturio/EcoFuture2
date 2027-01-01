@@ -1,6 +1,6 @@
+import { Suspense } from "react";
 import { Link } from "@/i18n/navigation";
 import { company } from "@/content/company";
-import { productHref } from "@/content";
 import {
   constructionLabel,
   getProductCategoryLinks,
@@ -15,6 +15,10 @@ import { PriceListButton } from "@/components/layout/price-list-button";
 import { ProductPhoto } from "@/components/media/product-photo";
 import { ProductBackLink } from "./product-back-link";
 import { ProductGallery } from "./product-gallery";
+import {
+  RelatedProductLink,
+  RelatedProductLinkFallback,
+} from "./related-product-link";
 
 export function BalancedProduct({
   locale,
@@ -94,22 +98,41 @@ export function BalancedProduct({
               {homeContent.related[locale]}
             </h2>
             <div className="site-product-row">
-              {related.map((item) => (
-                <Link
-                  key={item.id}
-                  href={productHref(item.slug)}
-                  className="balanced-card"
-                >
-                  <div className="balanced-card-photo">
-                    <ProductPhoto
-                      src={productImage(item)}
-                      alt={productName(item, locale)}
-                      sizes="(min-width: 768px) 22vw, 45vw"
-                    />
-                  </div>
-                  <strong>{productName(item, locale)}</strong>
-                </Link>
-              ))}
+              <Suspense
+                fallback={related.map((item) => (
+                  <RelatedProductLinkFallback
+                    key={item.id}
+                    slug={item.slug}
+                    className="balanced-card"
+                  >
+                    <div className="balanced-card-photo">
+                      <ProductPhoto
+                        src={productImage(item)}
+                        alt={productName(item, locale)}
+                        sizes="(min-width: 768px) 22vw, 45vw"
+                      />
+                    </div>
+                    <strong>{productName(item, locale)}</strong>
+                  </RelatedProductLinkFallback>
+                ))}
+              >
+                {related.map((item) => (
+                  <RelatedProductLink
+                    key={item.id}
+                    slug={item.slug}
+                    className="balanced-card"
+                  >
+                    <div className="balanced-card-photo">
+                      <ProductPhoto
+                        src={productImage(item)}
+                        alt={productName(item, locale)}
+                        sizes="(min-width: 768px) 22vw, 45vw"
+                      />
+                    </div>
+                    <strong>{productName(item, locale)}</strong>
+                  </RelatedProductLink>
+                ))}
+              </Suspense>
             </div>
           </div>
         </section>

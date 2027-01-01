@@ -45,6 +45,19 @@ export function SiteHeaderClient({
   const panelId = useId();
   const submenuId = useId();
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const productsRef = useRef<HTMLDivElement>(null);
+  const submenuButtonRef = useRef<HTMLButtonElement>(null);
+  const productsDismissedRef = useRef(false);
+
+  function openProducts() {
+    productsDismissedRef.current = false;
+    setProductsOpen(true);
+  }
+
+  function closeProducts() {
+    productsDismissedRef.current = true;
+    setProductsOpen(false);
+  }
   const onHome = pathname === "/";
   const onProducts =
     pathname.startsWith("/shop") ||
@@ -59,7 +72,10 @@ export function SiteHeaderClient({
           setOpen(false);
           buttonRef.current?.focus();
         }
-        setProductsOpen(false);
+        closeProducts();
+        if (productsRef.current?.contains(document.activeElement)) {
+          submenuButtonRef.current?.focus();
+        }
       }
     }
     document.addEventListener("keydown", onKey);
@@ -92,9 +108,24 @@ export function SiteHeaderClient({
               {labels.home[locale]}
             </Link>
             <div
+              ref={productsRef}
               className="site-nav-products"
-              onMouseEnter={() => setProductsOpen(true)}
-              onMouseLeave={() => setProductsOpen(false)}
+              onMouseEnter={openProducts}
+              onMouseLeave={() => {
+                productsDismissedRef.current = false;
+                setProductsOpen(false);
+              }}
+              onFocusCapture={() => {
+                if (!productsDismissedRef.current) openProducts();
+              }}
+              onBlurCapture={(event) => {
+                if (
+                  !event.currentTarget.contains(event.relatedTarget as Node)
+                ) {
+                  productsDismissedRef.current = false;
+                  setProductsOpen(false);
+                }
+              }}
             >
               <Link
                 href="/shop/"
@@ -103,12 +134,22 @@ export function SiteHeaderClient({
                 {labels.products[locale]}
               </Link>
               <button
+                ref={submenuButtonRef}
                 className="site-nav-submenu-btn"
                 type="button"
                 aria-expanded={productsOpen}
                 aria-controls={submenuId}
                 aria-label={labels.submenu[locale]}
-                onClick={() => setProductsOpen((value) => !value)}
+                onClick={() => {
+                  if (productsOpen) closeProducts();
+                  else openProducts();
+                }}
+                onKeyDown={(event) => {
+                  if (event.key === "ArrowDown") {
+                    event.preventDefault();
+                    openProducts();
+                  }
+                }}
               >
                 <span aria-hidden="true">▾</span>
               </button>
@@ -116,6 +157,7 @@ export function SiteHeaderClient({
                 id={submenuId}
                 className="site-nav-submenu"
                 data-open={productsOpen ? "" : undefined}
+                hidden={!productsOpen}
               >
                 {productLinks.map((item) => (
                   <Link

@@ -35,6 +35,7 @@ export default async function ShopPage({
       locale={asLocale(locale)}
       products={products}
       heading={t("heading")}
+      returnHref="/shop/"
     />
   );
 }

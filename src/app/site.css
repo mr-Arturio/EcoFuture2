@@ -1587,8 +1587,6 @@ html {
   box-shadow: var(--shadow-soft);
 }
 
-.site-nav-products:hover .site-nav-submenu,
-.site-nav-products:focus-within .site-nav-submenu,
 .site-nav-submenu[data-open] {
   display: grid;
 }

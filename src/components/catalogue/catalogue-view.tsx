@@ -1,6 +1,5 @@
 import { Suspense } from "react";
 import { Link } from "@/i18n/navigation";
-import { productHref } from "@/content";
 import {
   claims,
   getCatalogueCategoryTree,
@@ -12,18 +11,24 @@ import {
 } from "@/lib/site-content";
 import type { Locale, Product } from "@/types/catalogue";
 import { ProductPhoto } from "@/components/media/product-photo";
+import {
+  CatalogueProductLink,
+  CatalogueProductLinkFallback,
+} from "./catalogue-product-link";
 import { CollectionFilterSync } from "./collection-filter-sync";
 
 export function CatalogueView({
   locale,
   products,
   heading,
+  returnHref,
   activeCategoryId,
   activeCollectionId,
 }: {
   locale: Locale;
   products: Product[];
   heading: string;
+  returnHref: string;
   activeCategoryId?: string;
   activeCollectionId?: string;
 }) {
@@ -117,26 +122,51 @@ export function CatalogueView({
                 : "No products match this filter."}
             </p>
             <div className="balanced-grid">
-              {products.map((product) => (
-                <Link
-                  key={product.id}
-                  href={productHref(product.slug)}
-                  className="balanced-card"
-                  data-collections={product.collectionIds.join(" ")}
-                >
-                  <div className="balanced-card-photo">
-                    <ProductPhoto
-                      src={productImage(product)}
-                      alt={productName(product, locale)}
-                      sizes="(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 45vw"
-                    />
-                  </div>
-                  <span className="balanced-card-cue">
-                    {productCue(product, locale)}
-                  </span>
-                  <strong>{productName(product, locale)}</strong>
-                </Link>
-              ))}
+              <Suspense
+                fallback={products.map((product) => (
+                  <CatalogueProductLinkFallback
+                    key={product.id}
+                    slug={product.slug}
+                    returnHref={returnHref}
+                    className="balanced-card"
+                    collections={product.collectionIds.join(" ")}
+                  >
+                    <div className="balanced-card-photo">
+                      <ProductPhoto
+                        src={productImage(product)}
+                        alt={productName(product, locale)}
+                        sizes="(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 45vw"
+                      />
+                    </div>
+                    <span className="balanced-card-cue">
+                      {productCue(product, locale)}
+                    </span>
+                    <strong>{productName(product, locale)}</strong>
+                  </CatalogueProductLinkFallback>
+                ))}
+              >
+                {products.map((product) => (
+                  <CatalogueProductLink
+                    key={product.id}
+                    slug={product.slug}
+                    returnHref={returnHref}
+                    className="balanced-card"
+                    collections={product.collectionIds.join(" ")}
+                  >
+                    <div className="balanced-card-photo">
+                      <ProductPhoto
+                        src={productImage(product)}
+                        alt={productName(product, locale)}
+                        sizes="(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 45vw"
+                      />
+                    </div>
+                    <span className="balanced-card-cue">
+                      {productCue(product, locale)}
+                    </span>
+                    <strong>{productName(product, locale)}</strong>
+                  </CatalogueProductLink>
+                ))}
+              </Suspense>
             </div>
           </div>
         </div>

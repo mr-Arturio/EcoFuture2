@@ -63,12 +63,21 @@ test("Ukrainian home is the default locale", async ({ page }) => {
     page.getByRole("link", { name: "Паперовий Стакан “Рік Коня” чорний" }),
   ).toHaveCount(0);
   await expect(page.locator("#about")).toBeVisible();
-  await page.getByRole("button", { name: "Категорії продукції" }).click();
+  await page.getByRole("button", { name: "Категорії продукції" }).focus();
   await expect(
     page
       .getByRole("navigation", { name: "Основна навігація" })
       .getByRole("link", { name: "Стакани" }),
   ).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(
+    page
+      .getByRole("navigation", { name: "Основна навігація" })
+      .getByRole("link", { name: "Стакани" }),
+  ).toBeHidden();
+  await expect(
+    page.getByRole("button", { name: "Категорії продукції" }),
+  ).toHaveAttribute("aria-expanded", "false");
 });
 
 test("English home is served under /en/", async ({ page }) => {

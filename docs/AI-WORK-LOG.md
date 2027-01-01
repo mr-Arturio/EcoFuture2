@@ -1,5 +1,9 @@
 # AI work log
 
+## 2026-12-31 — Catalogue return and submenu close
+
+Product pages now keep the catalogue URL in a `from` parameter, so “Back to catalogue” returns to the category or collection the visitor used. Related-product links keep that same return URL. The product submenu now opens and closes from its explicit state, so Escape and the toggle hide it even while the control is focused or hovered.
+
 ## 2026-12-31 — Unused image cleanup
 
 Removed leftover review screenshots, the unused coffee-splash and About photos, and the default Next.js starter SVGs. Product, brand, partner, and current homepage images stayed in place.

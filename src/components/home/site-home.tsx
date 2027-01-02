@@ -146,20 +146,38 @@ export function SiteHome({ locale }: { locale: Locale }) {
           <div>
             <p className="natural-kicker">{claims.aboutTitle[locale]}</p>
             <h2>{claims.aboutLead[locale]}</h2>
-            <div className="balanced-about-copy">
+            <div className="site-about-copy">
+              <p className="site-about-offer">{claims.aboutOffer[locale]}</p>
               <p>{claims.aboutWarehouse[locale]}</p>
+              <h3>{claims.aboutCupsTitle[locale]}</h3>
               <p>{claims.aboutCups[locale]}</p>
-              <p>{claims.aboutBoard[locale]}</p>
-              <p>{claims.aboutClose[locale]}</p>
+              <ul className="site-about-points">
+                {claims.aboutPoints[locale].map((point) => (
+                  <li key={point.label}>
+                    <strong>{point.label}</strong>
+                    {" — "}
+                    {point.text}
+                  </li>
+                ))}
+              </ul>
+              <p className="site-about-close">{claims.aboutClose[locale]}</p>
             </div>
           </div>
           <div className="site-about-media">
             <Image
-              src="/home/leak-proof.png"
-              alt={locale === "uk" ? "Герметичність" : "Leak proof"}
-              width={1187}
-              height={1536}
-              sizes="(min-width: 768px) 18vw, 60vw"
+              src={
+                locale === "uk"
+                  ? "/home/about-benefits-uk.png"
+                  : "/home/about-benefits-en.png"
+              }
+              alt={
+                locale === "uk"
+                  ? "Герметичність, гарячі чи холодні напої, без BPA, екологічний"
+                  : "Leak proof, hot or cold drinks, BPA free, eco-friendly"
+              }
+              width={2048}
+              height={2048}
+              sizes="(min-width: 768px) 28vw, 80vw"
             />
           </div>
         </div>

@@ -1468,6 +1468,69 @@ html {
   letter-spacing: -0.03em;
 }
 
+.site-about .natural-kicker {
+  margin: 0 0 0.4rem;
+}
+
+.site-about-copy {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.85rem;
+  max-width: 38rem;
+}
+
+.site-about-copy p,
+.site-about-points {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.site-about-offer {
+  font-size: 1.05rem;
+  color: var(--color-charcoal);
+}
+
+.site-about h3 {
+  margin: 0.35rem 0 0;
+  color: var(--color-forest);
+  font-size: clamp(1.05rem, 1.7vw, 1.28rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.site-about-points {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.15rem 0 0.1rem 0;
+  list-style: none;
+}
+
+.site-about-points li {
+  position: relative;
+  padding-left: 1.15rem;
+}
+
+.site-about-points li::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-forest) 78%, var(--color-sage));
+}
+
+.site-about-points strong {
+  color: var(--color-forest);
+  font-weight: 700;
+}
+
+.site-about-close {
+  color: var(--color-forest);
+  font-weight: 700;
+}
+
 .site-benefit-card p,
 .site-media-card p,
 .site-section-lead,
@@ -1718,6 +1781,11 @@ html {
   .site-order,
   .balanced-product {
     grid-template-columns: 1.05fr 0.95fr;
+  }
+
+  .site-about {
+    align-items: start;
+    gap: 1.6rem;
   }
 
   .site-benefit-grid,

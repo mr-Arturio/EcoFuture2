@@ -293,24 +293,58 @@ export const claims = {
     en: "About us",
   },
   aboutLead: {
-    uk: "Український виробник паперового посуду: стакани, тарілки, набори, кришки, супутні товари",
-    en: "Ukrainian manufacturer of paper tableware: cups, plates, sets, lids, and related products",
+    uk: "Український виробник паперового посуду",
+    en: "Ukrainian manufacturer of paper tableware",
+  },
+  aboutOffer: {
+    uk: "Пропонуємо паперові стакани, тарілки, набори посуду, кришки та супутні товари.",
+    en: "We offer paper cups, plates, tableware sets, lids, and related products.",
   },
   aboutWarehouse: {
-    uk: "Уся наша вироблена продукція ретельно зберігається на нашому спеціальному складі, що гарантує швидку та надійну доставку. Кожен товар проходить перевірку перед тим, як потрапити на полиці, що забезпечує лише найкращу якість для наших клієнтів. Керуючи нашим складом, ми оптимізуємо логістику та скорочуємо непотрібні витрати, що дозволяє нам зекономити ваші кошти. Це гарантує, що наші продукти є не лише першокласними, але й конкурентоспроможними за ціною. Обирайте нас за Якість, Ефективність, та Доступніст.",
-    en: "All manufactured products are stored in our dedicated warehouse, which supports fast and reliable delivery. Every item is checked before it reaches the shelf. Warehouse handling is organised to reduce unnecessary cost, so the products stay competitive in price. Choose us for quality, efficiency, and accessibility.",
+    uk: "Кожен виріб проходить ретельну перевірку якості. Власний склад та ефективна логістика дозволяють нам забезпечувати швидку доставку та підтримувати конкурентні ціни.",
+    en: "Each item goes through a thorough quality check. Our own warehouse and efficient logistics allow us to provide fast delivery and keep competitive prices.",
+  },
+  aboutCupsTitle: {
+    uk: "Міцні, надійні та практичні паперові стакани",
+    en: "Strong, reliable, and practical paper cups",
   },
   aboutCups: {
-    uk: "Наші паперові стакани розроблені таким чином, щоб бути практичними та відповідати екологічним нормам. Вони виготовляються з використанням новітнього обладнання для забезпечення надійності, високої якості та захисту від протікання, без використання традиційних клеїв.",
-    en: "Our paper cups are designed to be practical and to meet environmental requirements. They are produced with current equipment for reliability, quality, and leak protection, without traditional glues.",
+    uk: "Виготовляємо стакани на сучасному обладнанні без використання традиційних клеїв, з дотриманням екологічних норм.",
+    en: "We make cups on modern equipment without traditional glues, while meeting environmental requirements.",
   },
-  aboutBoard: {
-    uk: "Що відрізняє наші паперові стакани, так це використання високоякісного картону щільністю від 190 до 350 г/м2, що забезпечує виняткову міцність і довговічність. Наші стакани мають одно- або двостороннє харчове ламіноване покриття (від 15 PE до 22 PE), що забезпечує безпеку та якість ваших напоїв.",
-    en: "Our paper cups use board from 190 to 350 g/m² for strength and durability, with one- or two-sided food-grade lamination from 15 PE to 22 PE.",
+  aboutPoints: {
+    uk: [
+      {
+        label: "Міцність",
+        text: "високоякісний картон щільністю 190–350 г/м².",
+      },
+      {
+        label: "Захист від протікання",
+        text: "одно- або двостороння ламінація харчовим поліетиленом (15–22 PE).",
+      },
+      {
+        label: "Безпека",
+        text: "використання матеріалів, призначених для контакту з харчовими продуктами.",
+      },
+    ],
+    en: [
+      {
+        label: "Strength",
+        text: "high-quality board with a density of 190–350 g/m².",
+      },
+      {
+        label: "Leak protection",
+        text: "one- or two-sided food-grade polyethylene lamination (15–22 PE).",
+      },
+      {
+        label: "Safety",
+        text: "use of materials intended for contact with food products.",
+      },
+    ],
   },
   aboutClose: {
-    uk: "Обирайте наші паперові стакани для більш екологічного, міцнішого та надійнішого рішення для ваших потреб!",
-    en: "Choose our paper cups for a more environmentally considered, stronger, and more reliable option.",
+    uk: "Якість, надійність та доступна ціна від українського виробника.",
+    en: "Quality, reliability, and an accessible price from a Ukrainian manufacturer.",
   },
 } as const;
 

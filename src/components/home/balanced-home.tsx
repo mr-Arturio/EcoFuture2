@@ -205,9 +205,19 @@ export function BalancedHome({ locale }: { locale: Locale }) {
           <p className="natural-kicker">{claims.aboutTitle[locale]}</p>
           <h2>{claims.aboutLead[locale]}</h2>
           <div className="balanced-about-copy">
+            <p>{claims.aboutOffer[locale]}</p>
             <p>{claims.aboutWarehouse[locale]}</p>
+            <h3>{claims.aboutCupsTitle[locale]}</h3>
             <p>{claims.aboutCups[locale]}</p>
-            <p>{claims.aboutBoard[locale]}</p>
+            <ul>
+              {claims.aboutPoints[locale].map((point) => (
+                <li key={point.label}>
+                  <strong>{point.label}</strong>
+                  {" — "}
+                  {point.text}
+                </li>
+              ))}
+            </ul>
             <p>{claims.aboutClose[locale]}</p>
           </div>
         </div>

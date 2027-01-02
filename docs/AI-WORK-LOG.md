@@ -1,5 +1,13 @@
 # AI work log
 
+## 2027-01-01 — About copy
+
+The homepage About section now uses the shorter manufacturer copy, with a heading, subheading, labelled points, and a closing line in Ukrainian and English.
+
+## 2027-01-01 — About benefit graphic
+
+The About section now uses a high-resolution 2×2 benefit graphic in brand colours, with Ukrainian and English versions: leak proof, hot or cold drinks, BPA free, and eco-friendly. The four tiles have a slight corner radius to match the rest of the site.
+
 ## 2026-12-31 — Catalogue return and submenu close
 
 Product pages now keep the catalogue URL in a `from` parameter, so “Back to catalogue” returns to the category or collection the visitor used. Related-product links keep that same return URL. The product submenu now opens and closes from its explicit state, so Escape and the toggle hide it even while the control is focused or hovered.
